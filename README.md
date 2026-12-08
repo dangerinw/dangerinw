@@ -16,6 +16,8 @@
 | **[form-to-docx-studio](https://github.com/dangerinw/form-to-docx-studio)** | Single-entry web form to multi-document Word (`.docx`) generator with real-time live preview and dynamic OOXML signature alignment. | `TypeScript` `OOXML` `Web App` |
 | **[tiktok-ai-automation-showcase](https://github.com/dangerinw/tiktok-ai-automation-showcase)** | End-to-End Multi-Tenant TikTok Affiliate AI Video Automation Platform. | `Node.js` `Puppeteer` `n8n` `LINE Messaging API` |
 | **[line-location-check-in](https://github.com/dangerinw/line-location-check-in)** | Employee attendance check-in web app via LINE LIFF with GPS geofencing (Haversine + Leaflet map), shift management, and LINE Bot push notifications. ([Live Demo](https://line-location-check-in.netlify.app/)) | `React 19` `LINE LIFF` `Leaflet` `PHP` `MySQL` |
+| **[enterprise-erp-case-study](https://github.com/dangerinw/enterprise-erp-case-study)** | Architecture & engineering case study of my work on a production ERP/HIS platform: 2FA (TOTP), ThaID OAuth2 SSO, PHP 8.5 + Docker upgrade, and digital signature workflows. | `PHP 8.5` `Yii2` `Docker` `Redis` |
+| **[yii2-totp-2fa-demo](https://github.com/dangerinw/yii2-totp-2fa-demo)** | Clean-room RFC 6238 TOTP Two-Factor Authentication (Google Authenticator) implementation with replay protection, Yii2 examples, and PHPUnit tests. ([Live Demo](https://dangerinw.github.io/yii2-totp-2fa-demo/)) | `PHP 8.5` `Yii2` `TOTP / 2FA` `PHPUnit` |
 
 ---
 
