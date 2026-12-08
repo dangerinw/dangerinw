@@ -1,4 +1,4 @@
-### Hi, I'm Issarapong Suwamat 👋
+﻿### Hi, I'm Issarapong Suwamat 👋
 
 **Full-Stack Developer** with 4+ years of experience building enterprise web systems (ERP/Back-Office), e-commerce platforms, API integrations, and workflow automation tools.
 
@@ -12,7 +12,7 @@
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| **[sima-shop](https://github.com/dangerinw/sima-shop)** | Full-Stack E-Commerce & Digital Account Marketplace with automated workflows and PromptPay integration. | `React 19` `Node.js` `Firebase` `Meta Graph API` |
+| **[sima-shop](https://github.com/dangerinw/sima-shop)** | Full-Stack E-Commerce & Digital Account Marketplace with automated workflows and PromptPay integration. ([Live Site](https://pubgsiam.shop/)) | `React 19` `Node.js` `Firebase` `Meta Graph API` |
 | **[form-to-docx-studio](https://github.com/dangerinw/form-to-docx-studio)** | Single-entry web form to multi-document Word (`.docx`) generator with real-time live preview, dynamic OOXML signature alignment, and 16-step case To-Do tracker. ([Live Demo](https://dangerinw.github.io/form-to-docx-studio/)) | `React 19` `TypeScript` `OOXML` `Web App` |
 | **[tiktok-ai-automation-showcase](https://github.com/dangerinw/tiktok-ai-automation-showcase)** | End-to-End Multi-Tenant TikTok Affiliate AI Video Automation Platform. | `Node.js` `Puppeteer` `n8n` `LINE Messaging API` |
 | **[line-location-check-in](https://github.com/dangerinw/line-location-check-in)** | Employee attendance check-in web app via LINE LIFF with GPS geofencing (Haversine + Leaflet map), shift management, and LINE Bot push notifications. ([Live Demo](https://line-location-check-in.netlify.app/)) | `React 19` `LINE LIFF` `Leaflet` `PHP` `MySQL` |
